@@ -1,0 +1,13 @@
+elt_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: xxxxx.ap-southeast-1
+      user: your_user
+      password: your_password
+      role: ACCOUNTADMIN
+      database: ELT_DB
+      warehouse: ELT_WH
+      schema: ANALYTICS
+      threads: 4
